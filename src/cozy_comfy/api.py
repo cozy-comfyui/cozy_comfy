@@ -36,11 +36,11 @@ def comfy_api_post(route:str, ident:str, data:dict[str, Any]) -> None:
     data['id'] = ident
     PromptServer.instance.send_sync(route, data)
 
-@PromptServer.instance.routes.get("/cozy_comfyui/message")
+@PromptServer.instance.routes.get("/cozy_comfy/message")
 async def api_message_get(req) -> Any:
     return web.json_response(ComfyAPIMessage.MESSAGE)
 
-@PromptServer.instance.routes.post(f"/cozy_comfyui/message")
+@PromptServer.instance.routes.post(f"/cozy_comfy/message")
 async def api_message_post(req) -> Any:
     json_data = await req.json()
     if (did := json_data.get("id", None)) is not None:

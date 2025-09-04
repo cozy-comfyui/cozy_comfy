@@ -11,7 +11,7 @@ from typing import Any
 import comfy.model_management
 from comfy_api.latest import ComfyExtension, io
 
-from cozy_comfyui import \
+from cozy_comfy import \
     COZY_INTERNAL, \
     InputType, \
     logger

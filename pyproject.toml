@@ -1,0 +1,48 @@
+[project]
+name = "cozy_comfy"
+dynamic = ["version"]
+description = "Cozy Comfy Node support library for node spec v3 and above"
+maintainers = [{ name = "Alexander G. Morano", email = "amorano@gmail.com" }]
+license = { file = "LICENSE" }
+readme = "README.md"
+authors = [
+    { name = "Alexander G. Morano", email = "amorano@gmail.com" }
+]
+classifiers = [
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Intended Audience :: Developers",
+]
+requires-python = ">=3.10"
+dependencies = [
+    "aenum>=3.1.15",
+    "aiohttp",
+    "blendmodes",
+    "daltonlens",
+    "loguru",
+    "matplotlib",
+    "numba",
+    "numpy>=1.25.0",
+    "opencv-contrib-python",
+    "Pillow",
+    "requests",
+    "scikit-image",
+    "scikit-learn"
+]
+
+[build-system]
+requires = ["setuptools>=45", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.dynamic]
+version = {attr = "cozy_comfy.__version__"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["cozy_comfy*"]
+namespaces = false

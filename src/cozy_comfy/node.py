@@ -90,7 +90,7 @@ class CozyImageNode(CozyBaseNode):
     @classmethod
     def define_schema(cls, **kwarg) -> io.Schema:
         schema = super(**kwarg).define_schema
-        schema.outputs.extend([
+        schema.outputs = [
             io.Image().Output(
                 display_name="RGBA",
                 tooltip="Full channel [RGBA] image. If there is an alpha, the image will be masked out with it when using this output."
@@ -103,5 +103,5 @@ class CozyImageNode(CozyBaseNode):
                 display_name="MASK",
                 tooltip="Single channel mask output."
             ),
-        ])
+        ]
         return schema

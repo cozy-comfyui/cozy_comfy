@@ -58,8 +58,6 @@ class CozyBaseNode(io.ComfyNode):
     @classmethod
     def define_schema(cls, prompt:bool=False, extra_png:bool=False, dynprompt:bool=False) -> io.Schema:
         schema = io.Schema(
-            #node_id="EmptyChromaRadianceLatentImage",
-            #category="latent/chroma_radiance",
             hidden=[
                 io.String.Input(id="ident", default="UNIQUE_ID")
             ],
